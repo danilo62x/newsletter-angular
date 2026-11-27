@@ -1,0 +1,753 @@
+{
+  "brand": "Boletim",
+  "common": {
+    "search": "Search",
+    "noResults": "No results",
+    "previous": "Previous",
+    "next": "Next",
+    "back": "Back",
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "confirm": "Confirm",
+    "edit": "Edit",
+    "remove": "Remove",
+    "add": "Add",
+    "all": "All",
+    "theme": "Theme",
+    "loading": "Loading",
+    "actions": "Actions",
+    "status": "Status",
+    "viewAll": "View all",
+    "optional": "optional",
+    "guest": "Guest",
+    "timeAgo": "{{time}} ago",
+    "readingMinutes": "{{count}} min read"
+  },
+  "nav": {
+    "home": "Home",
+    "archive": "Issues",
+    "subscribe": "Subscribe",
+    "about": "About",
+    "login": "Sign in",
+    "dashboard": "Dashboard"
+  },
+  "appNav": {
+    "publishSection": "Publishing",
+    "audienceSection": "Audience",
+    "analysisSection": "Analysis",
+    "settingsSection": "Account",
+    "dashboard": "Overview",
+    "campaigns": "Campaigns",
+    "subscribers": "Subscribers",
+    "segments": "Segments",
+    "automations": "Automations",
+    "reports": "Reports",
+    "settings": "Settings",
+    "notifications": "Notifications",
+    "collapse": "Collapse menu",
+    "logout": "Sign out",
+    "viewSite": "View the newsletter",
+    "listTitle": "Your list",
+    "listDesc": "{{count}} active subscribers"
+  },
+  "notifications": {
+    "newSubscriber": "{{name}} just subscribed",
+    "campaignLate": "{{name}} is past its send time",
+    "unsubscribed": "{{name}} unsubscribed"
+  },
+  "footer": {
+    "tagline": "A newsletter about writing, measuring and charging for email. {{count}} issues published, all of them open.",
+    "rights": "All rights reserved.",
+    "docs": "Documentation",
+    "deliverability": "Deliverability",
+    "privacy": "Privacy"
+  },
+  "auth": {
+    "loginTitle": "Sign in to the dashboard",
+    "loginSubtitle": "Write the issue, segment the list and read the numbers.",
+    "registerTitle": "Create account",
+    "registerSubtitle": "Start your newsletter today, with a public archive from issue one.",
+    "email": "Email",
+    "password": "Password",
+    "name": "Name",
+    "organization": "Publication",
+    "remember": "Keep me signed in",
+    "forgot": "Forgot password",
+    "loginCta": "Sign in",
+    "registerCta": "Create account",
+    "loggingIn": "Signing in…",
+    "noAccount": "No account yet?",
+    "hasAccount": "Already have an account?",
+    "loginLink": "Sign in",
+    "loginError": "Enter an email and a password.",
+    "loginSuccess": "Welcome back",
+    "registerSuccess": "Account created",
+    "demoTitle": "Demo account",
+    "demoHint": "Fake authentication: any email and password get you in.",
+    "terms": "I accept the terms of use and the privacy policy."
+  },
+  "validation": {
+    "required": "Required field",
+    "email": "Invalid email",
+    "min": "Write at least {{count}} characters"
+  },
+  "campaignStatuses": {
+    "rascunho": "Draft",
+    "agendada": "Scheduled",
+    "enviada": "Sent",
+    "atrasada": "Overdue"
+  },
+  "subStatuses": {
+    "ativo": "Active",
+    "cancelado": "Unsubscribed",
+    "rejeitado": "Bounced"
+  },
+  "plans": {
+    "gratis": {
+      "name": "Free",
+      "desc": "The full weekly issue, always."
+    },
+    "mensal": {
+      "name": "Monthly supporter",
+      "desc": "Everything in free, plus the behind-the-scenes material."
+    },
+    "anual": {
+      "name": "Yearly supporter",
+      "desc": "Same as monthly, with two months off."
+    }
+  },
+  "sources": {
+    "site": "From the site",
+    "importado": "Imported",
+    "indicacao": "Referral",
+    "evento": "Event"
+  },
+  "topics": {
+    "escrita": "Writing",
+    "metricas": "Metrics",
+    "dinheiro": "Money",
+    "tecnico": "Technical",
+    "bastidores": "Behind the scenes"
+  },
+  "metrics": {
+    "openRate": "Open rate",
+    "clickRate": "Click rate",
+    "ctor": "CTOR",
+    "unsubRate": "Unsubscribe rate",
+    "bounceRate": "Bounce rate",
+    "sent": "Sent",
+    "notSentYet": "Campaign not sent yet"
+  },
+  "cookie": {
+    "title": "This site uses cookies",
+    "desc": "We store theme and language preferences. Nothing is shared with third parties.",
+    "policy": "Read the policy",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "home": {
+    "hero": {
+      "badge": "{{count}} issues published",
+      "title": "A newsletter about writing, measuring and charging for email",
+      "subtitle": "Every week, one issue about building a list that is yours: the writing, the numbers that matter and everything I got wrong on the way.",
+      "readers": "{{count}} readers",
+      "openRate": "{{rate}} open rate",
+      "noSpam": "Unsubscribe in one click"
+    },
+    "latest": {
+      "eyebrow": "Just out",
+      "title": "The latest issue",
+      "all": "Browse the archive",
+      "badge": "Latest issue",
+      "read": "Read the issue"
+    },
+    "benefits": {
+      "eyebrow": "What you get",
+      "title": "One issue a week, no filler",
+      "subtitle": "No link roundups. Every issue is a full piece about one thing.",
+      "weekly": {
+        "title": "Every Thursday, early",
+        "desc": "A fixed day and a fixed hour. If I have nothing to say, I don't send."
+      },
+      "depth": {
+        "title": "One subject per issue",
+        "desc": "Long enough to be worth reading, short enough to fit in a coffee break."
+      },
+      "numbers": {
+        "title": "Numbers in the open",
+        "desc": "Subscribers, revenue and open rate published exactly as they are."
+      },
+      "noise": {
+        "title": "No noise",
+        "desc": "No ads, no cross-selling, no email outside the agreed time."
+      }
+    },
+    "recent": {
+      "eyebrow": "From the archive",
+      "title": "Recent issues",
+      "all": "View all"
+    },
+    "numbers": {
+      "readers": "readers on the list",
+      "issues": "issues published",
+      "openRate": "average open rate",
+      "years": "years writing"
+    },
+    "testimonials": {
+      "eyebrow": "Who reads it",
+      "title": "What subscribers say",
+      "t1": {
+        "text": "It's the only newsletter I read the day it lands. The writing is direct and I always leave with something I can apply that week.",
+        "role": "Product designer"
+      },
+      "t2": {
+        "text": "Publishing the numbers openly changed how I look at my own list. I stopped chasing size and started looking at engagement.",
+        "role": "Product manager"
+      },
+      "t3": {
+        "text": "I subscribed for the archive. I stayed because every issue answers a question I hadn't managed to put into words yet.",
+        "role": "Founder"
+      }
+    },
+    "cta": {
+      "title": "Start with the next issue",
+      "subtitle": "Drop your email and get Thursday's issue. If you don't like it, unsubscribe in one click.",
+      "plans": "See the support plans"
+    }
+  },
+  "archive": {
+    "title": "Issue archive",
+    "subtitle": "All {{count}} published issues, open to read without subscribing.",
+    "searchPlaceholder": "Search by subject, word or topic",
+    "series": "Series",
+    "tag": "Topic",
+    "allSeries": "All series",
+    "allTags": "All topics",
+    "clear": "Clear filters",
+    "results": "{{count}} issues found",
+    "emptyTitle": "No issue found",
+    "emptyDesc": "Try another word or clear the filters to see the whole archive."
+  },
+  "issue": {
+    "backToArchive": "Back to the archive",
+    "share": "Share",
+    "linkCopied": "Link copied",
+    "subscribeTitle": "Liked this issue?",
+    "subscribeDesc": "Get the next one in your inbox, every Thursday morning.",
+    "related": "Related issues",
+    "notFoundTitle": "Issue not found",
+    "notFoundDesc": "This address doesn't match any published issue."
+  },
+  "subscribe": {
+    "emailLabel": "Your email",
+    "nameLabel": "Your name",
+    "namePlaceholder": "How you'd like to be called",
+    "placeholder": "you@example.com",
+    "cta": "Subscribe",
+    "hint": "One issue a week. Unsubscribe whenever you want.",
+    "invalid": "That email doesn't look valid. Check it and try again.",
+    "duplicate": "This email is already on the list — you won't get it twice.",
+    "success": "{{email}} joined the list",
+    "doneTitle": "Done, you're on the list",
+    "doneDesc": "The next issue arrives Thursday morning.",
+    "another": "Subscribe another email"
+  },
+  "subscribePage": {
+    "title": "Subscribe to Boletim",
+    "subtitle": "Choose how you want to follow along. The weekly issue is free forever; support pays for the time spent writing.",
+    "popular": "Most chosen",
+    "free": "Free",
+    "period": {
+      "mes": "month",
+      "ano": "year"
+    },
+    "features": {
+      "weekly": "The full weekly issue",
+      "archive": "Public archive of every issue",
+      "reply": "Replies read by the writer",
+      "everything": "Everything in the free plan",
+      "extra": "Behind-the-scenes material and spreadsheets",
+      "earlyAccess": "Special issues before everyone else",
+      "community": "Readers' group",
+      "discount": "Two months off"
+    },
+    "yourData": "Your details",
+    "frequency": "Frequency",
+    "frequencies": {
+      "toda": "Every issue",
+      "resumo": "Fortnightly digest",
+      "mensal": "Monthly digest only"
+    },
+    "topics": "Topics",
+    "topicsHint": "Pick the subjects you care about — they come first in the digest.",
+    "digestTitle": "Monthly digest",
+    "digestDesc": "One extra email at the end of the month with what sparked the most conversation.",
+    "legal": "By subscribing you agree to receive emails from Boletim. Unsubscribe in one click, in the footer of any issue.",
+    "submitFree": "Subscribe for free",
+    "submitPaid": "Subscribe and support",
+    "confirmed": "Subscription confirmed on the {{plan}} plan."
+  },
+  "about": {
+    "title": "About Boletim",
+    "subtitle": "An independent publication about building an audience over email, written by someone who does it — and shows the numbers.",
+    "role": "Writes and edits Boletim",
+    "bio1": "I spent ten years working with product and content, and the last five writing over email. Boletim started as a spreadsheet where I tracked what worked on my own list.",
+    "bio2": "I write it alone, take no advertising and publish the numbers every six months. What keeps the publication going is the support of the people who read it.",
+    "issuesCount": "{{count}} issues published",
+    "readersCount": "{{count}} readers on the list",
+    "timeline": "Timeline",
+    "milestones": {
+      "start": {
+        "title": "The first issue",
+        "desc": "Thirty-two addresses, nearly all of them people I knew in person."
+      },
+      "thousand": {
+        "title": "Open archive",
+        "desc": "Every issue became a public page. Half of new signups started coming from the archive."
+      },
+      "paid": {
+        "title": "Support plan",
+        "desc": "I started charging without a paywall: the writing stays open, the extras go to supporters."
+      },
+      "today": {
+        "title": "Today",
+        "desc": "One issue a week, numbers published every six months and no advertising."
+      }
+    },
+    "faqTitle": "Frequently asked questions",
+    "faq": {
+      "frequency": {
+        "q": "How often does it arrive?",
+        "a": "One issue a week, Thursday morning. On a week with nothing to say, I skip it — better than filling your inbox."
+      },
+      "price": {
+        "q": "Do I have to pay to read?",
+        "a": "No. The weekly issue is open and the whole archive is public. The support plan unlocks the behind-the-scenes material and pays for the writing time."
+      },
+      "cancel": {
+        "q": "How do I unsubscribe?",
+        "a": "There's an unsubscribe link in the footer of every issue. One click and you're out, no form and no exit survey."
+      },
+      "privacy": {
+        "q": "What happens to my email?",
+        "a": "It stays on the list and nowhere else. I don't sell it, trade it or use it for anything other than sending the issue."
+      },
+      "archive": {
+        "q": "Can I read the older issues?",
+        "a": "All of them. The archive is public, with search and filtering by series, and it never asks you to sign up."
+      }
+    },
+    "ctaTitle": "Start with the next issue",
+    "ctaDesc": "Drop your email and get Thursday's issue."
+  },
+  "dashboard": {
+    "title": "Overview",
+    "subtitle": "How the list grew and how the latest campaigns did.",
+    "kpi": {
+      "subscribers": "Active subscribers",
+      "subscribersHint": "{{total}} addresses on file, unsubscribes included",
+      "growth": "Growth this month",
+      "growthHint": "{{joined}} joined, {{canceled}} left",
+      "thisMonth": "this month",
+      "averageHint": "Weighted average across sent campaigns",
+      "revenue": "Recurring revenue",
+      "revenueHint": "Monthly fees plus yearly ones divided by 12"
+    },
+    "chart": {
+      "title": "List growth",
+      "subtitle": "Active subscribers at the end of each month",
+      "lastMonths": "last {{count}} months",
+      "listSize": "List size"
+    },
+    "upcoming": {
+      "title": "Coming up",
+      "empty": "No campaign scheduled."
+    },
+    "clickRate": "Average clicks",
+    "latest": {
+      "title": "Latest campaigns",
+      "emptyTitle": "No campaign sent",
+      "emptyDesc": "As soon as the first issue goes out, its performance shows up here."
+    },
+    "churn": {
+      "title": "Recent unsubscribes",
+      "subtitle": "Who left the list in the past few days",
+      "empty": "Nobody has unsubscribed yet."
+    }
+  },
+  "campaigns": {
+    "title": "Campaigns",
+    "subtitle": "Drafts, scheduled and sent — with how each one performed.",
+    "new": "New campaign",
+    "campaign": "Campaign",
+    "date": "Date",
+    "sentAt": "Sent on",
+    "recipients": "Recipients",
+    "segment": "Segment",
+    "allSubscribers": "The whole active list",
+    "sentCount": "{{count}} sent",
+    "estimated": "{{count}} estimated",
+    "abBadge": "A/B test",
+    "lateHint": "Past its scheduled time",
+    "searchPlaceholder": "Search by title, subject or topic",
+    "results": "{{count}} campaigns",
+    "duplicate": "Duplicate",
+    "duplicated": "Campaign duplicated",
+    "removed": "Campaign removed",
+    "removeTitle": "Remove this campaign?",
+    "removeDesc": "The campaign and its metrics disappear from the list. This can't be undone.",
+    "emptyTitle": "No campaign found",
+    "emptyDesc": "Adjust the search or clear the filters to see every campaign."
+  },
+  "editor": {
+    "newTitle": "New campaign",
+    "untitled": "Untitled campaign",
+    "subtitle": "Write the body, choose who gets it, test the subject and schedule.",
+    "saved": "Campaign saved",
+    "scheduled": "Campaign scheduled",
+    "sent": "Campaign sent to {{count}} subscribers",
+    "sendNow": "Send now",
+    "sendTo": "Send to {{count}} subscribers",
+    "scheduleCta": "Schedule send",
+    "saveDraft": "Save draft",
+    "unsaved": "You have unsaved changes in this draft.",
+    "noRecipients": "No subscriber matches this segment.",
+    "words": "{{count}} words",
+    "blockCount": "{{count}} blocks",
+    "titleLabel": "Issue title",
+    "titlePlaceholder": "The title that shows up in the public archive",
+    "series": "Series",
+    "noSeries": "No series",
+    "tags": "Topics",
+    "tagsPlaceholder": "writing, metrics",
+    "addBlock": "Add block",
+    "addListItem": "Add item",
+    "listItem": "List item",
+    "moveUp": "Move up",
+    "moveDown": "Move down",
+    "blockType": "Block type",
+    "imageSeed": "Image",
+    "dividerHint": "A line separating two parts of the text.",
+    "tabs": {
+      "content": "Content",
+      "recipients": "Recipients",
+      "subject": "Subject",
+      "schedule": "Schedule"
+    },
+    "blocks": {
+      "paragraph": "Paragraph",
+      "heading": "Heading",
+      "quote": "Quote",
+      "list": "List",
+      "image": "Image",
+      "link": "Link card",
+      "divider": "Divider",
+      "button": "Button"
+    },
+    "placeholders": {
+      "paragraph": "Write the paragraph…",
+      "heading": "Section title",
+      "quote": "The line you want to highlight",
+      "image": "Image caption",
+      "linkLabel": "Card title",
+      "linkText": "One line explaining the link",
+      "buttonLabel": "Button text"
+    },
+    "seeds": {
+      "edicao-capa": "Issue cover",
+      "edicao-pauta": "Story notebook",
+      "edicao-arquivo": "Archive and desk",
+      "edicao-numeros-abertos": "Numbers and spreadsheet",
+      "edicao-bastidor": "Behind the scenes"
+    },
+    "preview": {
+      "title": "Email preview",
+      "desktop": "Desktop",
+      "mobile": "Phone",
+      "width": "{{width}} px wide",
+      "sender": "Sender",
+      "noSubject": "(no subject)",
+      "footer": "You get this because you subscribed to Boletim. Unsubscribe."
+    },
+    "recipients": {
+      "title": "Who gets it",
+      "desc": "Pick the whole list or a segment. The count runs on the spot, filtering real subscribers.",
+      "allDesc": "Every subscriber with an active status",
+      "estimate": "Send estimate",
+      "people": "people receive this campaign",
+      "manage": "Create or edit segments",
+      "empty": "No active subscriber matches this segment. Adjust the conditions before sending."
+    },
+    "subject": {
+      "label": "Subject",
+      "placeholder": "What shows up in the inbox",
+      "counter": "{{count}} characters — phones cut around 40",
+      "inbox": "How it lands in the inbox",
+      "inboxHint": "Subject and preheader exactly as the reader sees them before opening."
+    },
+    "preheader": {
+      "label": "Preheader",
+      "placeholder": "The line that shows after the subject",
+      "hint": "If left blank, the email client uses the start of the text."
+    },
+    "ab": {
+      "title": "Subject A/B test",
+      "desc": "Half the list gets variant A, half gets B. The one with more opens wins.",
+      "placeholder": "The second version of the subject",
+      "hint": "Only the subject changes between variants — the body is the same.",
+      "results": "Test result"
+    },
+    "schedule": {
+      "title": "When to send",
+      "desc": "Send now, pick a date or let it repeat.",
+      "when": "Date and time",
+      "repeat": "Repeat",
+      "modes": {
+        "agora": "Send now",
+        "agendar": "Schedule",
+        "recorrente": "Recurring"
+      },
+      "modeHints": {
+        "agora": "Goes out as soon as you confirm",
+        "agendar": "Goes out on the chosen date",
+        "recorrente": "Repeats from the chosen date"
+      },
+      "recurrences": {
+        "semanal": "Every week",
+        "quinzenal": "Every 15 days",
+        "mensal": "Every month"
+      }
+    },
+    "checklist": {
+      "title": "Before sending",
+      "subject": "The subject is written",
+      "preheader": "The preheader is filled in",
+      "body": "The body has enough text",
+      "recipients": "There are recipients in the segment"
+    }
+  },
+  "subscribers": {
+    "title": "Subscribers",
+    "subtitle": "{{count}} addresses on file, with history and engagement for each one.",
+    "search": "Search subscriber",
+    "searchPlaceholder": "Search by name, email or tag",
+    "import": "Import CSV",
+    "name": "Subscriber",
+    "email": "Email",
+    "plan": "Plan",
+    "tags": "Tags",
+    "engagement": "Engagement",
+    "joined": "Joined",
+    "opens": "Opens",
+    "clicks": "Clicks",
+    "lastOpen": "Last open",
+    "neverOpened": "Never opened",
+    "opensClicks": "{{opens}} opens · {{clicks}} clicks",
+    "results": "{{count}} subscribers",
+    "paying": "Supporters",
+    "selectAll": "Select everyone on this page",
+    "clearSelection": "Clear selection",
+    "tagSelected": "Tag {{count}} selected",
+    "bulkTagTitle": "Add a tag in bulk",
+    "bulkTagSubtitle": "The tag goes to the {{count}} selected subscribers.",
+    "bulkTagged": "Tag applied to {{count}} subscribers",
+    "newTag": "Tag name",
+    "noTags": "No tags",
+    "tagAdded": "Tag {{tag}} added",
+    "history": "History",
+    "cancel": "Unsubscribe",
+    "reactivate": "Resubscribe",
+    "canceledToast": "{{name}} left the list",
+    "reactivatedToast": "{{name}} is back on the list",
+    "emptyTitle": "No subscriber found",
+    "emptyDesc": "Adjust the search or clear the filters to see the whole list.",
+    "events": {
+      "joined": "Joined the list",
+      "opened": "Opened an issue",
+      "clicked": "Clicked a link",
+      "canceled": "Unsubscribed",
+      "campaign": "Received {{title}}"
+    }
+  },
+  "segments": {
+    "title": "Segments",
+    "subtitle": "Each segment is a question about the list. The count comes from filtering real subscribers.",
+    "new": "New segment",
+    "edit": "Edit segment",
+    "name": "Name",
+    "namePlaceholder": "Engaged readers",
+    "color": "Colour",
+    "untitled": "Unnamed segment",
+    "modalSubtitle": "Every condition applies at once. The number follows your changes.",
+    "created": "Segment created",
+    "updated": "Segment updated",
+    "removed": "Segment removed",
+    "removeTitle": "Remove this segment?",
+    "removeDesc": "Campaigns using this segment go back to sending to the whole list.",
+    "emptyTitle": "No segment yet",
+    "emptyDesc": "Create the first cut to send the right message to the right group.",
+    "conditionCount": "{{count}} conditions",
+    "people": "active subscribers ({{share}}% of the list)",
+    "liveCount": "Live count, filtering the real list",
+    "ofTotal": "of {{total}} on file",
+    "addCondition": "Add condition",
+    "emptyConditions": "No conditions: the segment takes the whole list.",
+    "and": "and also",
+    "days": "days",
+    "tagPlaceholder": "product",
+    "field": "Field",
+    "operator": "Operator",
+    "value": "Value",
+    "fields": {
+      "plano": "Plan",
+      "tags": "Tag",
+      "abriu": "Opened",
+      "inscricao": "Signup",
+      "origem": "Source",
+      "status": "Status"
+    },
+    "operators": {
+      "igual": "is",
+      "diferente": "is not",
+      "contem": "contains",
+      "nao-contem": "does not contain",
+      "ultimos-dias": "in the last",
+      "antes-de": "before",
+      "depois-de": "after"
+    }
+  },
+  "automations": {
+    "title": "Automations",
+    "subtitle": "Sequences that go out on their own when someone joins, supports or gets a tag.",
+    "active": "Active",
+    "paused": "Paused",
+    "activeCount": "Active sequences",
+    "activeHint": "Paused ones included",
+    "totalSent": "Total sent",
+    "totalSentHint": "Adding up every step",
+    "openHint": "Weighted average across steps",
+    "steps": "Steps",
+    "triggerLabel": "Trigger",
+    "immediately": "Right away",
+    "afterDays": "After {{count}} days",
+    "dayOffset": "day {{count}} from the trigger",
+    "stepSent": "{{count}} sent",
+    "activatedToast": "Sequence activated",
+    "pausedToast": "Sequence paused",
+    "removed": "Sequence removed",
+    "removeTitle": "Remove this sequence?",
+    "removeDesc": "Its steps and history disappear from the list.",
+    "emptyTitle": "No sequence here",
+    "emptyDesc": "Change the filter to see the other sequences.",
+    "triggers": {
+      "inscricao": "New signup",
+      "plano-pago": "Became a supporter",
+      "tag": "Got a tag"
+    },
+    "triggerHints": {
+      "inscricao": "Fires as soon as the email joins the list",
+      "plano-pago": "Fires when someone takes a paid plan",
+      "tag": "Fires when the chosen tag is applied"
+    }
+  },
+  "reports": {
+    "title": "Reports",
+    "subtitle": "Opens, clicks, best hours and the balance between who joins and who leaves.",
+    "sentCampaigns": "Campaigns sent",
+    "sentHint": "Only the ones already out are counted",
+    "weighted": "Weighted by the number of sends",
+    "byCampaign": "Opens and clicks per campaign",
+    "byCampaignHint": "The ten most recent campaigns, oldest to newest",
+    "byLink": "Clicks per link",
+    "byLinkHint": "Adding up the body links of every sent campaign",
+    "noLinks": "No sent campaign had a link in the body.",
+    "bestHours": "Best hours",
+    "bestHoursHint": "Opens grouped by the hour of the send",
+    "bestHourBadge": "Best at {{hour}} · {{rate}}",
+    "growthVsChurn": "Growth against churn",
+    "growthVsChurnHint": "Who joined and who left, month by month",
+    "newSubs": "New",
+    "canceledSubs": "Unsubscribes",
+    "abTitle": "Subject A/B test",
+    "abHint": "The two variants side by side, with the winner marked",
+    "abSplit": "{{opened}} of {{sent}}",
+    "winner": "Winner",
+    "noAb": "No sent campaign ran a subject A/B test.",
+    "tableTitle": "Every campaign sent",
+    "emptyTitle": "Nothing to measure yet",
+    "emptyDesc": "As soon as the first campaign goes out, the reports show up here."
+  },
+  "import": {
+    "title": "Import subscribers",
+    "subtitle": "The file is read in your browser. Nothing gets uploaded anywhere.",
+    "pick": "Choose a CSV file",
+    "pickHint": "First row with the column names",
+    "exampleTitle": "Expected format",
+    "changeFile": "Change file",
+    "rows": "{{count}} rows",
+    "column": "Column {{number}}",
+    "ignore": "Ignore",
+    "mapName": "Name column",
+    "mapEmail": "Email column",
+    "mapTags": "Tags column",
+    "needEmail": "Pick which column holds the email to continue.",
+    "willImport": "Will be imported",
+    "duplicated": "Already on the list",
+    "invalid": "Invalid emails",
+    "confirm": "Import {{count}}",
+    "andMore": "and {{count}} more rows",
+    "doneTitle": "Import finished",
+    "doneDesc": "{{imported}} joined, {{duplicated}} were already on the list and {{invalid}} had an invalid email.",
+    "successToast": "{{count}} subscribers imported",
+    "emptyFile": "The file is empty or has no header row.",
+    "readError": "The file could not be read."
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Your profile, the publication details, the plans and the look.",
+    "tabs": {
+      "profile": "Profile",
+      "publication": "Publication",
+      "plans": "Paid plans",
+      "appearance": "Appearance"
+    },
+    "role": "Role",
+    "profileSaved": "Profile saved",
+    "publicationTitle": "Publication details",
+    "publicationDesc": "Name, domain and sender that show up in every send.",
+    "publicationSaved": "Publication saved",
+    "pubName": "Publication name",
+    "domain": "Domain",
+    "senderName": "Sender name",
+    "senderEmail": "Sender email",
+    "replyTo": "Reply to",
+    "address": "Footer address",
+    "addressHint": "A physical address is required by nearly every email law.",
+    "doubleOptIn": "Double opt-in",
+    "doubleOptInHint": "Asks for email confirmation before joining the list.",
+    "publicArchive": "Public archive",
+    "publicArchiveHint": "Keeps published issues open to people who don't subscribe.",
+    "noCharge": "no charge",
+    "currentSubscribers": "Subscribers on this plan",
+    "payoutTitle": "Payouts",
+    "payoutDesc": "Where the money from paid plans goes.",
+    "payoutAccount": "Bank account ending in 4471",
+    "payoutConnected": "Connected",
+    "appearanceTitle": "Appearance and language",
+    "darkMode": "Dark mode",
+    "darkModeHint": "Applies to the dashboard and to the public newsletter.",
+    "language": "Language",
+    "cookiePrefs": "Cookie preferences",
+    "resetData": "Restore demo data",
+    "resetDataHint": "Puts campaigns, subscribers, segments and automations back to the initial state.",
+    "dataReset": "Demo data restored"
+  },
+  "notFound": {
+    "title": "This page doesn't exist",
+    "desc": "The address may have changed, or the issue you're looking for hasn't been published yet.",
+    "back": "Back to the dashboard",
+    "home": "Go to the home page",
+    "archive": "See the archive"
+  }
+}

@@ -1,0 +1,753 @@
+{
+  "brand": "Boletim",
+  "common": {
+    "search": "Buscar",
+    "noResults": "Sin resultados",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "back": "Volver",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "close": "Cerrar",
+    "confirm": "Confirmar",
+    "edit": "Editar",
+    "remove": "Eliminar",
+    "add": "Añadir",
+    "all": "Todos",
+    "theme": "Tema",
+    "loading": "Cargando",
+    "actions": "Acciones",
+    "status": "Estado",
+    "viewAll": "Ver todo",
+    "optional": "opcional",
+    "guest": "Invitado",
+    "timeAgo": "Hace {{time}}",
+    "readingMinutes": "{{count}} min de lectura"
+  },
+  "nav": {
+    "home": "Inicio",
+    "archive": "Ediciones",
+    "subscribe": "Suscribirse",
+    "about": "Acerca de",
+    "login": "Entrar",
+    "dashboard": "Panel"
+  },
+  "appNav": {
+    "publishSection": "Publicación",
+    "audienceSection": "Audiencia",
+    "analysisSection": "Análisis",
+    "settingsSection": "Cuenta",
+    "dashboard": "Resumen",
+    "campaigns": "Campañas",
+    "subscribers": "Suscriptores",
+    "segments": "Segmentos",
+    "automations": "Automatizaciones",
+    "reports": "Informes",
+    "settings": "Configuración",
+    "notifications": "Notificaciones",
+    "collapse": "Contraer menú",
+    "logout": "Salir",
+    "viewSite": "Ver el boletín",
+    "listTitle": "Tu lista",
+    "listDesc": "{{count}} suscriptores activos"
+  },
+  "notifications": {
+    "newSubscriber": "{{name}} acaba de suscribirse",
+    "campaignLate": "{{name}} pasó de la hora de envío",
+    "unsubscribed": "{{name}} canceló la suscripción"
+  },
+  "footer": {
+    "tagline": "Un boletín sobre escribir, medir y cobrar por correo. {{count}} ediciones publicadas, todas abiertas.",
+    "rights": "Todos los derechos reservados.",
+    "docs": "Documentación",
+    "deliverability": "Entregabilidad",
+    "privacy": "Privacidad"
+  },
+  "auth": {
+    "loginTitle": "Entrar al panel",
+    "loginSubtitle": "Escribe la edición, segmenta la lista y lee las métricas.",
+    "registerTitle": "Crear cuenta",
+    "registerSubtitle": "Empieza tu boletín hoy, con el archivo abierto desde la primera edición.",
+    "email": "Correo",
+    "password": "Contraseña",
+    "name": "Nombre",
+    "organization": "Publicación",
+    "remember": "Mantener la sesión",
+    "forgot": "Olvidé la contraseña",
+    "loginCta": "Entrar",
+    "registerCta": "Crear cuenta",
+    "loggingIn": "Entrando…",
+    "noAccount": "¿Todavía no tienes cuenta?",
+    "hasAccount": "¿Ya tienes cuenta?",
+    "loginLink": "Entrar",
+    "loginError": "Indica correo y contraseña.",
+    "loginSuccess": "Bienvenida de vuelta",
+    "registerSuccess": "Cuenta creada",
+    "demoTitle": "Cuenta de demostración",
+    "demoHint": "Autenticación ficticia: cualquier correo y contraseña entran.",
+    "terms": "Acepto los términos de uso y la política de privacidad."
+  },
+  "validation": {
+    "required": "Campo obligatorio",
+    "email": "Correo inválido",
+    "min": "Escribe al menos {{count}} caracteres"
+  },
+  "campaignStatuses": {
+    "rascunho": "Borrador",
+    "agendada": "Programada",
+    "enviada": "Enviada",
+    "atrasada": "Atrasada"
+  },
+  "subStatuses": {
+    "ativo": "Activo",
+    "cancelado": "Cancelado",
+    "rejeitado": "Rebotado"
+  },
+  "plans": {
+    "gratis": {
+      "name": "Gratis",
+      "desc": "La edición semanal completa, siempre."
+    },
+    "mensal": {
+      "name": "Mecenas mensual",
+      "desc": "Todo lo del plan gratis, más el material de trastienda."
+    },
+    "anual": {
+      "name": "Mecenas anual",
+      "desc": "Lo mismo que el mensual, con dos meses de descuento."
+    }
+  },
+  "sources": {
+    "site": "Desde el sitio",
+    "importado": "Importado",
+    "indicacao": "Recomendación",
+    "evento": "Evento"
+  },
+  "topics": {
+    "escrita": "Escritura",
+    "metricas": "Métricas",
+    "dinheiro": "Dinero",
+    "tecnico": "Técnico",
+    "bastidores": "Trastienda"
+  },
+  "metrics": {
+    "openRate": "Apertura",
+    "clickRate": "Clics",
+    "ctor": "CTOR",
+    "unsubRate": "Cancelación",
+    "bounceRate": "Rebote",
+    "sent": "Enviados",
+    "notSentYet": "Campaña aún no enviada"
+  },
+  "cookie": {
+    "title": "Este sitio usa cookies",
+    "desc": "Guardamos preferencias de tema e idioma. Nada se comparte con terceros.",
+    "policy": "Leer la política",
+    "accept": "Aceptar",
+    "decline": "Rechazar"
+  },
+  "home": {
+    "hero": {
+      "badge": "{{count}} ediciones publicadas",
+      "title": "Un boletín sobre escribir, medir y cobrar por correo",
+      "subtitle": "Cada semana, una edición sobre construir una lista que sea tuya: el texto, los números que importan y lo que hice mal por el camino.",
+      "readers": "{{count}} lectores",
+      "openRate": "{{rate}} de apertura",
+      "noSpam": "Cancela con un clic"
+    },
+    "latest": {
+      "eyebrow": "Recién salida",
+      "title": "La última edición",
+      "all": "Ver el archivo",
+      "badge": "Última edición",
+      "read": "Leer la edición"
+    },
+    "benefits": {
+      "eyebrow": "Lo que recibes",
+      "title": "Una edición por semana, sin relleno",
+      "subtitle": "Nada de listas de enlaces. Cada edición es un texto entero sobre una sola cosa.",
+      "weekly": {
+        "title": "Cada jueves, temprano",
+        "desc": "Un día fijo y una hora fija. Si no tengo nada que decir, no envío."
+      },
+      "depth": {
+        "title": "Un tema por edición",
+        "desc": "Lo bastante largo para valer la lectura y lo bastante corto para caber en un café."
+      },
+      "numbers": {
+        "title": "Números abiertos",
+        "desc": "Suscriptores, ingresos y tasa de apertura publicados tal como son."
+      },
+      "noise": {
+        "title": "Sin ruido",
+        "desc": "Ni anuncios, ni venta cruzada, ni correos fuera de la hora acordada."
+      }
+    },
+    "recent": {
+      "eyebrow": "Del archivo",
+      "title": "Ediciones recientes",
+      "all": "Ver todas"
+    },
+    "numbers": {
+      "readers": "lectores en la lista",
+      "issues": "ediciones publicadas",
+      "openRate": "de apertura media",
+      "years": "años escribiendo"
+    },
+    "testimonials": {
+      "eyebrow": "Quién lo lee",
+      "title": "Lo que dicen los suscriptores",
+      "t1": {
+        "text": "Es el único boletín que leo el día que llega. El texto es directo y siempre salgo con algo que puedo aplicar esa semana.",
+        "role": "Diseñadora de producto"
+      },
+      "t2": {
+        "text": "Publicar los números abiertos cambió mi forma de mirar mi propia lista. Dejé de perseguir tamaño y empecé a mirar el compromiso.",
+        "role": "Gerente de producto"
+      },
+      "t3": {
+        "text": "Me suscribí por el archivo. Me quedé porque cada edición responde una duda que ni sabía formular.",
+        "role": "Fundadora"
+      }
+    },
+    "cta": {
+      "title": "Empieza por la próxima edición",
+      "subtitle": "Deja tu correo y recibe la edición del jueves. Si no te gusta, cancelas con un clic.",
+      "plans": "Ver los planes de apoyo"
+    }
+  },
+  "archive": {
+    "title": "Archivo de ediciones",
+    "subtitle": "Las {{count}} ediciones publicadas, abiertas para leer sin suscribirse.",
+    "searchPlaceholder": "Buscar por asunto, palabra o tema",
+    "series": "Serie",
+    "tag": "Tema",
+    "allSeries": "Todas las series",
+    "allTags": "Todos los temas",
+    "clear": "Limpiar filtros",
+    "results": "{{count}} ediciones encontradas",
+    "emptyTitle": "Ninguna edición encontrada",
+    "emptyDesc": "Prueba otra palabra o limpia los filtros para ver todo el archivo."
+  },
+  "issue": {
+    "backToArchive": "Volver al archivo",
+    "share": "Compartir",
+    "linkCopied": "Enlace copiado",
+    "subscribeTitle": "¿Te gustó esta edición?",
+    "subscribeDesc": "Recibe la próxima en tu bandeja, cada jueves por la mañana.",
+    "related": "Ediciones relacionadas",
+    "notFoundTitle": "Edición no encontrada",
+    "notFoundDesc": "Esta dirección no corresponde a ninguna edición publicada."
+  },
+  "subscribe": {
+    "emailLabel": "Tu correo",
+    "nameLabel": "Tu nombre",
+    "namePlaceholder": "Cómo quieres que te llamen",
+    "placeholder": "tu@ejemplo.com",
+    "cta": "Suscribirme",
+    "hint": "Una edición por semana. Cancela cuando quieras.",
+    "invalid": "Ese correo no parece válido. Revísalo e inténtalo de nuevo.",
+    "duplicate": "Este correo ya está en la lista — no lo recibirás dos veces.",
+    "success": "{{email}} entró en la lista",
+    "doneTitle": "Listo, ya estás en la lista",
+    "doneDesc": "La próxima edición llega el jueves por la mañana.",
+    "another": "Suscribir otro correo"
+  },
+  "subscribePage": {
+    "title": "Suscribirse a Boletim",
+    "subtitle": "Elige cómo quieres seguirlo. La edición semanal es gratis para siempre; el apoyo paga el tiempo de escribir.",
+    "popular": "El más elegido",
+    "free": "Gratis",
+    "period": {
+      "mes": "mes",
+      "ano": "año"
+    },
+    "features": {
+      "weekly": "La edición semanal completa",
+      "archive": "Archivo público de todas las ediciones",
+      "reply": "Respuestas leídas por quien escribe",
+      "everything": "Todo lo del plan gratis",
+      "extra": "Material de trastienda y hojas de cálculo",
+      "earlyAccess": "Ediciones especiales antes que nadie",
+      "community": "Grupo de lectores",
+      "discount": "Dos meses de descuento"
+    },
+    "yourData": "Tus datos",
+    "frequency": "Frecuencia",
+    "frequencies": {
+      "toda": "Cada edición",
+      "resumo": "Resumen quincenal",
+      "mensal": "Solo el resumen del mes"
+    },
+    "topics": "Temas",
+    "topicsHint": "Elige los asuntos que más te interesan — van primero en el resumen.",
+    "digestTitle": "Resumen del mes",
+    "digestDesc": "Un correo extra a fin de mes con lo que dio más conversación.",
+    "legal": "Al suscribirte aceptas recibir correos de Boletim. Cancela con un clic, en el pie de cualquier edición.",
+    "submitFree": "Suscribirme gratis",
+    "submitPaid": "Suscribirme y apoyar",
+    "confirmed": "Suscripción confirmada en el plan {{plan}}."
+  },
+  "about": {
+    "title": "Sobre Boletim",
+    "subtitle": "Una publicación independiente sobre construir audiencia por correo, escrita por quien lo hace — y enseña los números.",
+    "role": "Escribe y edita Boletim",
+    "bio1": "Pasé diez años trabajando con producto y contenido, y los últimos cinco escribiendo por correo. Boletim nació de una hoja de cálculo donde anotaba qué funcionaba en mi propia lista.",
+    "bio2": "Lo escribo sola, no acepto publicidad y publico los números cada semestre. Lo que sostiene la publicación es el apoyo de quien la lee.",
+    "issuesCount": "{{count}} ediciones publicadas",
+    "readersCount": "{{count}} lectores en la lista",
+    "timeline": "Línea de tiempo",
+    "milestones": {
+      "start": {
+        "title": "La primera edición",
+        "desc": "Treinta y dos direcciones, casi todas de gente que conocía en persona."
+      },
+      "thousand": {
+        "title": "Archivo abierto",
+        "desc": "Cada edición pasó a ser una página pública. La mitad de las altas empezó a venir del archivo."
+      },
+      "paid": {
+        "title": "Plan de apoyo",
+        "desc": "Empecé a cobrar sin muro: el texto sigue abierto, los extras son para quien apoya."
+      },
+      "today": {
+        "title": "Hoy",
+        "desc": "Una edición por semana, números publicados cada seis meses y ningún anuncio."
+      }
+    },
+    "faqTitle": "Preguntas frecuentes",
+    "faq": {
+      "frequency": {
+        "q": "¿Con qué frecuencia llega?",
+        "a": "Una edición por semana, el jueves por la mañana. En semana sin tema, no envío — prefiero saltarla a llenarte la bandeja."
+      },
+      "price": {
+        "q": "¿Tengo que pagar para leer?",
+        "a": "No. La edición semanal es abierta y todo el archivo es público. El plan de apoyo da acceso al material de trastienda y paga el tiempo de escribir."
+      },
+      "cancel": {
+        "q": "¿Cómo cancelo?",
+        "a": "Hay un enlace de baja en el pie de cada edición. Un clic y listo, sin formulario ni encuesta de salida."
+      },
+      "privacy": {
+        "q": "¿Qué pasa con mi correo?",
+        "a": "Se queda en la lista y en ningún otro sitio. No lo vendo, no lo cambio ni lo uso para nada que no sea enviar la edición."
+      },
+      "archive": {
+        "q": "¿Puedo leer las ediciones antiguas?",
+        "a": "Todas. El archivo es público, con búsqueda y filtro por serie, y nunca pide registro."
+      }
+    },
+    "ctaTitle": "Empieza por la próxima edición",
+    "ctaDesc": "Deja tu correo y recibe la edición del jueves."
+  },
+  "dashboard": {
+    "title": "Resumen",
+    "subtitle": "Cómo creció la lista y cómo fueron las últimas campañas.",
+    "kpi": {
+      "subscribers": "Suscriptores activos",
+      "subscribersHint": "{{total}} direcciones en la base, cancelaciones incluidas",
+      "growth": "Crecimiento del mes",
+      "growthHint": "{{joined}} entraron, {{canceled}} salieron",
+      "thisMonth": "en el mes",
+      "averageHint": "Media ponderada de las campañas enviadas",
+      "revenue": "Ingresos recurrentes",
+      "revenueHint": "Mensualidades más anualidades divididas entre 12"
+    },
+    "chart": {
+      "title": "Crecimiento de la lista",
+      "subtitle": "Suscriptores activos al final de cada mes",
+      "lastMonths": "últimos {{count}} meses",
+      "listSize": "Tamaño de la lista"
+    },
+    "upcoming": {
+      "title": "Próximos envíos",
+      "empty": "Ninguna campaña programada."
+    },
+    "clickRate": "Clics medios",
+    "latest": {
+      "title": "Últimas campañas",
+      "emptyTitle": "Ninguna campaña enviada",
+      "emptyDesc": "En cuanto salga la primera edición, su desempeño aparece aquí."
+    },
+    "churn": {
+      "title": "Cancelaciones recientes",
+      "subtitle": "Quién salió de la lista en los últimos días",
+      "empty": "Nadie ha cancelado por ahora."
+    }
+  },
+  "campaigns": {
+    "title": "Campañas",
+    "subtitle": "Borradores, programadas y enviadas — con el desempeño de cada una.",
+    "new": "Nueva campaña",
+    "campaign": "Campaña",
+    "date": "Fecha",
+    "sentAt": "Enviada el",
+    "recipients": "Destinatarios",
+    "segment": "Segmento",
+    "allSubscribers": "Toda la lista activa",
+    "sentCount": "{{count}} enviados",
+    "estimated": "{{count}} estimados",
+    "abBadge": "Prueba A/B",
+    "lateHint": "Pasó de la hora programada",
+    "searchPlaceholder": "Buscar por título, asunto o tema",
+    "results": "{{count}} campañas",
+    "duplicate": "Duplicar",
+    "duplicated": "Campaña duplicada",
+    "removed": "Campaña eliminada",
+    "removeTitle": "¿Eliminar la campaña?",
+    "removeDesc": "La campaña y sus métricas desaparecen de la lista. No se puede deshacer.",
+    "emptyTitle": "Ninguna campaña encontrada",
+    "emptyDesc": "Ajusta la búsqueda o limpia los filtros para ver todas las campañas."
+  },
+  "editor": {
+    "newTitle": "Nueva campaña",
+    "untitled": "Campaña sin título",
+    "subtitle": "Escribe el cuerpo, elige quién la recibe, prueba el asunto y programa.",
+    "saved": "Campaña guardada",
+    "scheduled": "Campaña programada",
+    "sent": "Campaña enviada a {{count}} suscriptores",
+    "sendNow": "Enviar ahora",
+    "sendTo": "Enviar a {{count}} suscriptores",
+    "scheduleCta": "Programar envío",
+    "saveDraft": "Guardar borrador",
+    "unsaved": "Tienes cambios sin guardar en este borrador.",
+    "noRecipients": "Ningún suscriptor coincide con ese segmento.",
+    "words": "{{count}} palabras",
+    "blockCount": "{{count}} bloques",
+    "titleLabel": "Título de la edición",
+    "titlePlaceholder": "El título que aparece en el archivo público",
+    "series": "Serie",
+    "noSeries": "Sin serie",
+    "tags": "Temas",
+    "tagsPlaceholder": "escritura, métricas",
+    "addBlock": "Añadir bloque",
+    "addListItem": "Añadir elemento",
+    "listItem": "Elemento de la lista",
+    "moveUp": "Mover arriba",
+    "moveDown": "Mover abajo",
+    "blockType": "Tipo de bloque",
+    "imageSeed": "Imagen",
+    "dividerHint": "Una línea que separa dos partes del texto.",
+    "tabs": {
+      "content": "Contenido",
+      "recipients": "Destinatarios",
+      "subject": "Asunto",
+      "schedule": "Programar"
+    },
+    "blocks": {
+      "paragraph": "Párrafo",
+      "heading": "Subtítulo",
+      "quote": "Cita",
+      "list": "Lista",
+      "image": "Imagen",
+      "link": "Tarjeta de enlace",
+      "divider": "Separador",
+      "button": "Botón"
+    },
+    "placeholders": {
+      "paragraph": "Escribe el párrafo…",
+      "heading": "Título de la sección",
+      "quote": "La frase que quieres destacar",
+      "image": "Pie de la imagen",
+      "linkLabel": "Título de la tarjeta",
+      "linkText": "Una línea explicando el enlace",
+      "buttonLabel": "Texto del botón"
+    },
+    "seeds": {
+      "edicao-capa": "Portada de la edición",
+      "edicao-pauta": "Cuaderno de temas",
+      "edicao-arquivo": "Archivo y escritorio",
+      "edicao-numeros-abertos": "Números y hoja de cálculo",
+      "edicao-bastidor": "Trastienda"
+    },
+    "preview": {
+      "title": "Vista previa del correo",
+      "desktop": "Ordenador",
+      "mobile": "Móvil",
+      "width": "{{width}} px de ancho",
+      "sender": "Remitente",
+      "noSubject": "(sin asunto)",
+      "footer": "Recibes esto porque te suscribiste a Boletim. Cancelar suscripción."
+    },
+    "recipients": {
+      "title": "Quién lo recibe",
+      "desc": "Elige toda la lista o un segmento. El recuento se hace al momento, filtrando suscriptores de verdad.",
+      "allDesc": "Todos los suscriptores con estado activo",
+      "estimate": "Estimación de envío",
+      "people": "personas reciben esta campaña",
+      "manage": "Crear o editar segmentos",
+      "empty": "Ningún suscriptor activo coincide con este segmento. Ajusta las condiciones antes de enviar."
+    },
+    "subject": {
+      "label": "Asunto",
+      "placeholder": "Lo que aparece en la bandeja de entrada",
+      "counter": "{{count}} caracteres — el móvil corta cerca de 40",
+      "inbox": "Cómo llega a la bandeja",
+      "inboxHint": "Asunto y precabecera tal como los ve el lector antes de abrir."
+    },
+    "preheader": {
+      "label": "Precabecera",
+      "placeholder": "La línea que aparece después del asunto",
+      "hint": "Si la dejas vacía, el cliente de correo usa el inicio del texto."
+    },
+    "ab": {
+      "title": "Prueba A/B de asunto",
+      "desc": "La mitad de la lista recibe la variante A y la otra mitad la B. Gana la de más aperturas.",
+      "placeholder": "La segunda versión del asunto",
+      "hint": "Solo cambia el asunto entre variantes — el cuerpo es el mismo.",
+      "results": "Resultado de la prueba"
+    },
+    "schedule": {
+      "title": "Cuándo enviar",
+      "desc": "Envía ahora, marca una fecha o déjalo repitiéndose.",
+      "when": "Fecha y hora",
+      "repeat": "Repetir",
+      "modes": {
+        "agora": "Enviar ahora",
+        "agendar": "Programar",
+        "recorrente": "Recurrente"
+      },
+      "modeHints": {
+        "agora": "Sale en cuanto confirmes",
+        "agendar": "Sale en la fecha elegida",
+        "recorrente": "Se repite a partir de la fecha elegida"
+      },
+      "recurrences": {
+        "semanal": "Cada semana",
+        "quinzenal": "Cada 15 días",
+        "mensal": "Cada mes"
+      }
+    },
+    "checklist": {
+      "title": "Antes de enviar",
+      "subject": "El asunto está escrito",
+      "preheader": "La precabecera está rellenada",
+      "body": "El cuerpo tiene texto suficiente",
+      "recipients": "Hay destinatarios en el segmento"
+    }
+  },
+  "subscribers": {
+    "title": "Suscriptores",
+    "subtitle": "{{count}} direcciones en la base, con historial y compromiso de cada una.",
+    "search": "Buscar suscriptor",
+    "searchPlaceholder": "Buscar por nombre, correo o etiqueta",
+    "import": "Importar CSV",
+    "name": "Suscriptor",
+    "email": "Correo",
+    "plan": "Plan",
+    "tags": "Etiquetas",
+    "engagement": "Compromiso",
+    "joined": "Entró el",
+    "opens": "Aperturas",
+    "clicks": "Clics",
+    "lastOpen": "Última apertura",
+    "neverOpened": "Nunca abrió",
+    "opensClicks": "{{opens}} aperturas · {{clicks}} clics",
+    "results": "{{count}} suscriptores",
+    "paying": "Mecenas",
+    "selectAll": "Seleccionar todos de la página",
+    "clearSelection": "Limpiar selección",
+    "tagSelected": "Etiquetar {{count}}",
+    "bulkTagTitle": "Añadir etiqueta en lote",
+    "bulkTagSubtitle": "La etiqueta va a los {{count}} suscriptores seleccionados.",
+    "bulkTagged": "Etiqueta aplicada a {{count}} suscriptores",
+    "newTag": "Nombre de la etiqueta",
+    "noTags": "Sin etiquetas",
+    "tagAdded": "Etiqueta {{tag}} añadida",
+    "history": "Historial",
+    "cancel": "Cancelar suscripción",
+    "reactivate": "Reactivar suscripción",
+    "canceledToast": "{{name}} salió de la lista",
+    "reactivatedToast": "{{name}} volvió a la lista",
+    "emptyTitle": "Ningún suscriptor encontrado",
+    "emptyDesc": "Ajusta la búsqueda o limpia los filtros para ver toda la lista.",
+    "events": {
+      "joined": "Entró en la lista",
+      "opened": "Abrió una edición",
+      "clicked": "Hizo clic en un enlace",
+      "canceled": "Canceló la suscripción",
+      "campaign": "Recibió {{title}}"
+    }
+  },
+  "segments": {
+    "title": "Segmentos",
+    "subtitle": "Cada segmento es una pregunta sobre la lista. El recuento sale de filtrar suscriptores de verdad.",
+    "new": "Nuevo segmento",
+    "edit": "Editar segmento",
+    "name": "Nombre",
+    "namePlaceholder": "Lectores comprometidos",
+    "color": "Color",
+    "untitled": "Segmento sin nombre",
+    "modalSubtitle": "Todas las condiciones valen a la vez. El número sigue tus cambios.",
+    "created": "Segmento creado",
+    "updated": "Segmento actualizado",
+    "removed": "Segmento eliminado",
+    "removeTitle": "¿Eliminar el segmento?",
+    "removeDesc": "Las campañas que lo usaban pasan a enviarse a toda la lista.",
+    "emptyTitle": "Todavía no hay segmentos",
+    "emptyDesc": "Crea el primer recorte para enviar el mensaje correcto al grupo correcto.",
+    "conditionCount": "{{count}} condiciones",
+    "people": "suscriptores activos ({{share}}% de la lista)",
+    "liveCount": "Recuento en vivo, filtrando la lista de verdad",
+    "ofTotal": "de {{total}} en la base",
+    "addCondition": "Añadir condición",
+    "emptyConditions": "Sin condiciones: el segmento toma toda la lista.",
+    "and": "y además",
+    "days": "días",
+    "tagPlaceholder": "producto",
+    "field": "Campo",
+    "operator": "Operador",
+    "value": "Valor",
+    "fields": {
+      "plano": "Plan",
+      "tags": "Etiqueta",
+      "abriu": "Abrió",
+      "inscricao": "Alta",
+      "origem": "Origen",
+      "status": "Estado"
+    },
+    "operators": {
+      "igual": "es igual a",
+      "diferente": "es distinto de",
+      "contem": "contiene",
+      "nao-contem": "no contiene",
+      "ultimos-dias": "en los últimos",
+      "antes-de": "antes de",
+      "depois-de": "después de"
+    }
+  },
+  "automations": {
+    "title": "Automatizaciones",
+    "subtitle": "Secuencias que salen solas cuando alguien entra, apoya o recibe una etiqueta.",
+    "active": "Activa",
+    "paused": "Pausada",
+    "activeCount": "Secuencias activas",
+    "activeHint": "Contando las pausadas",
+    "totalSent": "Total enviado",
+    "totalSentHint": "Sumando todos los pasos",
+    "openHint": "Media ponderada de los pasos",
+    "steps": "Pasos",
+    "triggerLabel": "Disparador",
+    "immediately": "Al instante",
+    "afterDays": "Después de {{count}} días",
+    "dayOffset": "día {{count}} desde el disparador",
+    "stepSent": "{{count}} enviados",
+    "activatedToast": "Secuencia activada",
+    "pausedToast": "Secuencia pausada",
+    "removed": "Secuencia eliminada",
+    "removeTitle": "¿Eliminar la secuencia?",
+    "removeDesc": "Sus pasos y su historial desaparecen de la lista.",
+    "emptyTitle": "Ninguna secuencia aquí",
+    "emptyDesc": "Cambia el filtro para ver las otras secuencias.",
+    "triggers": {
+      "inscricao": "Alta nueva",
+      "plano-pago": "Se volvió mecenas",
+      "tag": "Recibió una etiqueta"
+    },
+    "triggerHints": {
+      "inscricao": "Se dispara en cuanto el correo entra en la lista",
+      "plano-pago": "Se dispara cuando alguien contrata un plan de pago",
+      "tag": "Se dispara cuando se aplica la etiqueta elegida"
+    }
+  },
+  "reports": {
+    "title": "Informes",
+    "subtitle": "Aperturas, clics, mejores horarios y el saldo entre quien entra y quien sale.",
+    "sentCampaigns": "Campañas enviadas",
+    "sentHint": "Solo cuentan las que ya salieron",
+    "weighted": "Ponderado por el número de envíos",
+    "byCampaign": "Aperturas y clics por campaña",
+    "byCampaignHint": "Las diez campañas más recientes, de la más antigua a la más nueva",
+    "byLink": "Clics por enlace",
+    "byLinkHint": "Sumando los enlaces del cuerpo de todas las campañas enviadas",
+    "noLinks": "Ninguna campaña enviada tenía enlaces en el cuerpo.",
+    "bestHours": "Mejores horarios",
+    "bestHoursHint": "Aperturas agrupadas por la hora del envío",
+    "bestHourBadge": "Mejor a las {{hour}} · {{rate}}",
+    "growthVsChurn": "Crecimiento contra cancelación",
+    "growthVsChurnHint": "Quién entró y quién salió, mes a mes",
+    "newSubs": "Nuevos",
+    "canceledSubs": "Cancelaciones",
+    "abTitle": "Prueba A/B de asunto",
+    "abHint": "Las dos variantes lado a lado, con la ganadora marcada",
+    "abSplit": "{{opened}} de {{sent}}",
+    "winner": "Ganadora",
+    "noAb": "Ninguna campaña enviada hizo prueba A/B de asunto.",
+    "tableTitle": "Todas las campañas enviadas",
+    "emptyTitle": "Todavía no hay nada que medir",
+    "emptyDesc": "En cuanto se envíe la primera campaña, los informes aparecen aquí."
+  },
+  "import": {
+    "title": "Importar suscriptores",
+    "subtitle": "El archivo se lee en tu navegador. Nada se sube a ningún sitio.",
+    "pick": "Elegir un archivo CSV",
+    "pickHint": "Primera fila con el nombre de las columnas",
+    "exampleTitle": "Formato esperado",
+    "changeFile": "Cambiar archivo",
+    "rows": "{{count}} filas",
+    "column": "Columna {{number}}",
+    "ignore": "Ignorar",
+    "mapName": "Columna del nombre",
+    "mapEmail": "Columna del correo",
+    "mapTags": "Columna de las etiquetas",
+    "needEmail": "Elige qué columna tiene el correo para continuar.",
+    "willImport": "Entran en la lista",
+    "duplicated": "Ya estaban en la lista",
+    "invalid": "Correos inválidos",
+    "confirm": "Importar {{count}}",
+    "andMore": "y {{count}} filas más",
+    "doneTitle": "Importación terminada",
+    "doneDesc": "{{imported}} entraron, {{duplicated}} ya estaban en la lista y {{invalid}} tenían correo inválido.",
+    "successToast": "{{count}} suscriptores importados",
+    "emptyFile": "El archivo está vacío o no tiene cabecera.",
+    "readError": "No se pudo leer el archivo."
+  },
+  "settings": {
+    "title": "Configuración",
+    "subtitle": "Tu perfil, los datos de la publicación, los planes y la apariencia.",
+    "tabs": {
+      "profile": "Perfil",
+      "publication": "Publicación",
+      "plans": "Planes de pago",
+      "appearance": "Apariencia"
+    },
+    "role": "Cargo",
+    "profileSaved": "Perfil guardado",
+    "publicationTitle": "Datos de la publicación",
+    "publicationDesc": "Nombre, dominio y remitente que aparecen en cada envío.",
+    "publicationSaved": "Publicación guardada",
+    "pubName": "Nombre de la publicación",
+    "domain": "Dominio",
+    "senderName": "Nombre del remitente",
+    "senderEmail": "Correo del remitente",
+    "replyTo": "Responder a",
+    "address": "Dirección en el pie",
+    "addressHint": "La dirección física es obligatoria en casi toda la legislación de correo.",
+    "doubleOptIn": "Confirmación en dos pasos",
+    "doubleOptInHint": "Pide confirmación por correo antes de entrar en la lista.",
+    "publicArchive": "Archivo público",
+    "publicArchiveHint": "Deja las ediciones publicadas abiertas para quien no se suscribe.",
+    "noCharge": "sin cobro",
+    "currentSubscribers": "Suscriptores en este plan",
+    "payoutTitle": "Cobros",
+    "payoutDesc": "Adónde va el dinero de los planes de pago.",
+    "payoutAccount": "Cuenta bancaria terminada en 4471",
+    "payoutConnected": "Conectada",
+    "appearanceTitle": "Apariencia e idioma",
+    "darkMode": "Modo oscuro",
+    "darkModeHint": "Vale para el panel y para el boletín público.",
+    "language": "Idioma",
+    "cookiePrefs": "Preferencias de cookies",
+    "resetData": "Restaurar datos de demostración",
+    "resetDataHint": "Devuelve campañas, suscriptores, segmentos y automatizaciones al estado inicial.",
+    "dataReset": "Datos de demostración restaurados"
+  },
+  "notFound": {
+    "title": "Esta página no existe",
+    "desc": "La dirección puede haber cambiado, o la edición que buscas aún no se ha publicado.",
+    "back": "Volver al panel",
+    "home": "Ir al inicio",
+    "archive": "Ver el archivo"
+  }
+}
